@@ -1,0 +1,11 @@
+flask
+yfinance
+plotly
+pandas
+numpy
+
+qiskit
+qiskit-aer
+
+qiskit-machine-learning
+qiskit-algorithms
